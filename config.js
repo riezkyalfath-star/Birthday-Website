@@ -21,7 +21,7 @@ window.BDAY_CONFIG = {
   /* ---------- 1. Who it's for --------------------------------------------- */
   name: "Sayangg",        // her name, the way you'd write it in a sentence
   nickname: "Sayang",      // what you call her. "" = use her name instead
-  lights: "",            // what the sign spells at the big moment.
+  lights: "Nadja Naura",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
                          // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
   portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
@@ -40,7 +40,7 @@ window.BDAY_CONFIG = {
   clock: "12h",          // "12h" shows 12:03 AM, "24h" shows 00:03
 
   /* ---------- 4. The cake -------------------------------------------------- */
-  age: "2","1"             // optional. A number like 24 puts number candles "2" and "4"
+  age: null,             // optional. A number like 24 puts number candles "2" and "4"
                          // on the cake. null = plain candles instead
   candles: 5,            // how many plain candles when age is null (1 to 9)
 

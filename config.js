@@ -19,7 +19,7 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Sayangg",        // her name, the way you'd write it in a sentence
+  name: "Sayanggg",        // her name, the way you'd write it in a sentence
   nickname: "Sayang",      // what you call her. "" = use her name instead
   lights: "Nadja Naura",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
@@ -51,8 +51,9 @@ window.BDAY_CONFIG = {
   // example line below, remove the // in front of it and change the file name.
   // To remove a photo, delete its line.
   photos: [
-    { src: "assets/images/photo1.jpg", caption: "" },
-    { src: "assets/images/photo2.jpg", caption: "" },
+    { src: "assets/images/photo1.jpg", caption: "lucuuu kann" },
+    { src: "assets/images/photo2.jpg", caption: "gemess yaa" },
+    { src: "assets/images/photo3.jpg", caption: "hehe" },
     // { src: "assets/images/photo3.jpg", caption: "" },
   ],
 
@@ -96,12 +97,12 @@ a piece of happiness to you
 I made all this...
 as a birthday present to you
 
-I'm glad we met on zzz
+I'm verry luck with u
 thanks for the friendship we made
 thanks for everything
 
 I wish you all the best
-May your life be at ease
+Semoga kamu selalu dimudahkan
 May all your wishes come true
 
 Remember
@@ -148,18 +149,18 @@ a very happy birthday babyy ❤️
   // A line that uses {from} is simply not shown while "from" (part 2) is "".
   ui: {
     meta: {
-      title: "Happy birthday, {name}"                     // the browser tab
+      title: "Happy birthdayy, {name}"                     // the browser tab
     },
     chrome: {                                             // the thin bar at the top
       slate: "Scene {n} of {total}",
-      soundHint: "(Sound on, if you can)",
+      soundHint: "(Sound on)",
       pauseMusic: "Pause music",
       playMusic: "Play music"
     },
     countdown: {                                          // only if birthdayDate is in the future
       slug: "INT. A DARK ROOM — NOT YET",
       lead: "Not yet, {nickname}.",
-      line: "This room opens at midnight on your birthday.",
+      line: "This room opens on your birthday.",
       oneDay: "{n} DAY",                                  // shown before the clock: 1 DAY 03:14:09
       manyDays: "{n} DAYS",                               // 2 DAYS 03:14:09
       hint: "(Leave this open. It starts by itself.)",
@@ -171,10 +172,10 @@ a very happy birthday babyy ❤️
       leadToday: "It’s your birthday, {name}.",                 // later on the birthday
       leadDefault: "Happy birthday, {name}.",                   // any other time
       line: "Every light in here is yours to turn on.",
-      cordLabel: "Pull for the lights",
+      cordLabel: "Tarik nyalain lampunyaa sayang",
       cordAria: "Pull the cord to turn on the lights",
       cordHint: "(A tap works too.)",
-      lightsUp: "(Lights up. It’s all for you.)",
+      lightsUp: "(Yeayy nyalaa. It’s all for you.)",
       midnight: "(You came at midnight. Of course you did.)",
       playRecord: "Put the record on"
     },
@@ -185,35 +186,35 @@ a very happy birthday babyy ❤️
       projectorOn: "Turn on the projector"
     },
     projector: {                                          // scene 3: the photos
-      starring: "STARRING",
-      portraitAlt: "{name}",
+      starring: "GUEST STARR",
+      portraitAlt: "Nadjaaaa",
       next: "Next photo",
       back: "Back",
       skip: "Skip to the cake",
       counter: "Photo {n} / {total}",
       photoAlt: "Photo {n} of {total}",
       captionHint: "(add a caption in config.js)",        // only seen with ?preview
-      bringCake: "Bring out the cake"
+      bringCake: "Ambil kuenyaaa"
     },
     cake: {                                               // scene 4: candles and the wish
-      enter: "(Candles first. Then a wish.)",
-      strike: "Strike a match",
-      strikeHint: "(Tap it, or swipe the match along the box.)",
-      light: "Light the candles",
+      enter: "(Nyalain lilinnya duluu. terus make a wish.)",
+      strike: "Nyalain koreknya sek",
+      strikeHint: "(Pencet aja koreknya trs geser.)",
+      light: "Nyalain lilinnyaa sayang",
       lightHint: "(Touch the flame to each wick, or tap Light the candles.)",
       counter: "{n} of {total} lit",
       candleAria: "Light candle {n} of {total}",
       wish: "Make a wish. Take your time.",
-      hold: "Hold to blow out the candles",
-      holdLonger: "Hold it a little longer.",
-      useMic: "or blow into your mic",
-      micNote: "(Nothing is recorded.)",
-      listening: "Blow now. I’m listening.",
-      micFailed: "Couldn’t hear you. Hold the label instead."
+      hold: "Tahan buat niup lilinnya",
+      holdLonger: "Tahan agak lamaann.",
+      useMic: "atau tiup lewat mic?",
+      micNote: "(gaada yg kerekam kok.)",
+      listening: "Tiup sekarang. aku dengerin.",
+      micFailed: "ga kedengeran. tahan aja deh ya hehe."
     },
     peak: {                                               // scene 5: your name in lights
       title: "Happy birthday,",
-      wishMade: "(Wish made at {time}. Don’t tell anyone.)",
+      wishMade: "(Wish made at {time}. semoga terkabul sayanggg.)",
       openCard: "Open your card",
       encore: "Light your name again",
       sr: "Happy birthday, {name}. Your name is in lights.",
